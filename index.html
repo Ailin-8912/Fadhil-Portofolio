@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fadhil | Portofolio Pelajar</title>
+
+    <link rel="icon" type="image/jpg" href="images/f.png" />
+    <link rel="shortcut icon" href="images/f.png" />
+
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- LOADING SCREEN DENGAN FOTO LOGO KEDIP-KEDIP -->
+    <div id="loader">
+      <div class="loader-box">
+        <div class="brand-logo loader-logo" aria-label="Logo F.M">
+          <img src="images/f.png" alt="Logo" class="logo-img loader-logo-img" />
+          <span class="logo-tag">ARCHIVE</span>
+        </div>
+
+        <div class="spinner"></div>
+        <p class="loader-text">MEMUAT PROFIL<span class="dots">...</span></p>
+        <div class="progress-bar-container">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANIMATED PARTICLE BACKGROUND -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- CUSTOM CURSOR GLOW -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- NAVBAR UTAMA -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo brand-logo" data-page="home">
+          <img src="images/f.png" alt="Logo F.M" class="logo-img" />
+        </a>
+
+        <nav class="nav-links" id="nav-links">
+          <a
+            href="#home"
+            class="nav-item active"
+            data-tooltip="Home"
+            data-page="home"
+          >
+            <i class="fa-solid fa-house"></i>
+          </a>
+          <a
+            href="#about"
+            class="nav-item"
+            data-tooltip="About Me"
+            data-page="home"
+          >
+            <i class="fa-solid fa-user"></i>
+          </a>
+          <a
+            href="#tasks"
+            class="nav-item"
+            data-tooltip="School Assignments"
+            data-page="home"
+          >
+            <i class="fa-solid fa-folder-open"></i>
+          </a>
+          <a
+            href="#gallery"
+            class="nav-item"
+            data-tooltip="Gallery"
+            data-page="home"
+          >
+            <i class="fa-solid fa-images"></i>
+          </a>
+          <a
+            href="#contact"
+            class="nav-item"
+            data-tooltip="Contact & Social"
+            data-page="home"
+          >
+            <i class="fa-solid fa-paper-plane"></i>
+          </a>
+        </nav>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         HALAMAN 1: BERANDA (PORTFOLIO UTAMA)
+         ========================================================= -->
+    <main id="page-home" class="page-view active-page">
+      <!-- HERO SECTION -->
+      <section id="home" class="hero">
+        <div class="hero-content reveal">
+          <span class="greeting">Personal Space & Student Archive</span>
+          <h1 class="hero-title">
+            Halo, Saya <span class="gradient-text">Fadhil</span>
+          </h1>
+          <p class="hero-subtitle">
+            Seorang <span id="typing-text" class="accent"></span
+            ><span class="cursor-blink">|</span>
+          </p>
+          <p class="hero-desc">
+            Selamat datang di ruang digital pribadi saya. Tempat berbagi cerita
+            perjalanan belajar, hobi, serta dokumentasi tugas-tugas sekolah.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary"
+              >Kenali Saya <i class="fa-solid fa-user"></i
+            ></a>
+            <a href="#tasks" class="btn btn-outline">Lihat Tugas Sekolah</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT / PROFILE SECTION -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">
+            ABOUT <span class="gradient-text">ME</span>
+          </h2>
+          <div class="about-grid">
+            <div class="glass-card about-text reveal">
+              <h3>Tentang Saya</h3>
+              <p>
+                "Seorang pelajar aktif yang antusias menyeimbangkan pembelajaran
+                Diniyyah, Bahasa Inggris, IT, dan berbagai mata pelajaran
+                sekolah lainnya. Website ini menjadi ruang pribadi saya untuk
+                mendokumentasikan setiap tugas, karya, dan proses belajar dari
+                waktu ke waktu."
+              </p>
+              <div class="skills-tags">
+                <span
+                  ><i class="fa-solid fa-graduation-cap"></i> Pelajar
+                  Aktif</span
+                >
+                <span
+                  ><i class="fa-solid fa-laptop-code"></i> Belajar Coding</span
+                >
+                <span><i class="fa-solid fa-book-open"></i> Reading</span>
+              </div>
+            </div>
+
+            <div class="stats-wrapper reveal">
+              <div class="glass-card stat-item">
+                <h4>SMA</h4>
+                <p>Jenjang Pendidikan</p>
+              </div>
+              <div class="glass-card stat-item">
+                <h4 class="counter" data-target="2">0</h4>
+                <p>Arsip Tugas Utama</p>
+              </div>
+              <div class="glass-card stat-item">
+                <h4 class="counter" data-target="100">0</h4>
+                <p>% Rasa Ingin Tahu</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 KOLOM TUGAS SEKOLAH SECTION -->
+      <section id="tasks" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-badge">Dokumentasi Belajar</span>
+            <h2 class="section-title">
+              TUGAS <span class="gradient-text">SEKOLAH</span>
+            </h2>
+            <p class="section-subtitle">
+              Kumpulan hasil pengerjaan tugas sekolah, rangkuman materi, dan
+              karya kreatif.
+            </p>
+          </div>
+
+          <div class="tasks-grid">
+            <!-- Kolom Tugas 1: IT -->
+            <div class="glass-card task-card reveal">
+              <div class="task-header">
+                <div class="task-icon cyan-icon">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <span class="task-number">01</span>
+              </div>
+              <h3 class="task-title">IT</h3>
+              <p class="task-desc">
+                Latihan dasar pembuatan halaman web menggunakan struktur HTML,
+                gaya CSS, dan interaksi sederhana JavaScript.
+              </p>
+              <div class="task-footer">
+                <span class="task-tag">Praktik Web</span>
+                <a href="#it" class="task-link" data-page="it"
+                  >Lihat Hasil
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </div>
+
+            <!-- Kolom Tugas 2: English -->
+            <div class="glass-card task-card reveal">
+              <div class="task-header">
+                <div class="task-icon emerald-icon">
+                  <i class="fa-solid fa-language"></i>
+                </div>
+                <span class="task-number">02</span>
+              </div>
+              <h3 class="task-title">English</h3>
+              <p class="task-desc">Kumpulan video vlog, podcast dan drama.</p>
+              <div class="task-footer">
+                <span class="task-tag">Video</span>
+                <a href="#english" class="task-link" data-page="english"
+                  >Tonton Karya
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY SECTION -->
+      <section id="gallery" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-badge">Momen & Dokumentasi</span>
+            <h2 class="section-title">
+              MY <span class="gradient-text">GALLERY</span>
+            </h2>
+            <p class="section-subtitle">
+              Geser foto secara manual atau arahkan kursor untuk memperbesar
+              momen kegiatan.
+            </p>
+          </div>
+
+          <div class="gallery-wrapper reveal" id="gallery-wrapper">
+            <div class="gallery-track" id="gallery-track">
+              <div class="gallery-item">
+                <img src="images/Daurah ilmiyyah 1.jpg" alt="Daurah Ilmiyyah" />
+                <div class="gallery-caption">
+                  <span>Daurah Ilmiyyah</span>
+                </div>
+              </div>
+
+              <div class="gallery-item">
+                <img src="images/Daurah ilmiyyah.jpg" alt="Daurah Ilmiyyah" />
+                <div class="gallery-caption">
+                  <span>Daurah Ilmiyyah</span>
+                </div>
+              </div>
+
+              <div class="gallery-item">
+                <img src="images/Poster ig.png" alt="Popda" />
+                <div class="gallery-caption">
+                  <span>Popda</span>
+                </div>
+              </div>
+
+              <div class="gallery-item">
+                <img src="images/🏕.jpg" alt="Camping" />
+                <div class="gallery-caption">
+                  <span>Camping</span>
+                </div>
+              </div>
+
+              <div class="gallery-item">
+                <img src="images/Yel-yel.jpg" alt="Camping" />
+                <div class="gallery-caption">
+                  <span>Camping</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GET IN TOUCH (CONTACT SECTION - 2 KOLOM) -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">GET IN TOUCH</h2>
+
+          <div class="contact-grid">
+            <form class="glass-card contact-form reveal" id="contact-form">
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder=" "
+                />
+                <label for="name">Your Name</label>
+              </div>
+
+              <div class="input-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder=" "
+                />
+                <label for="email">Your Email</label>
+              </div>
+
+              <div class="input-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder=" "
+                ></textarea>
+                <label for="message">Your Message</label>
+              </div>
+
+              <button type="submit" class="btn-send">
+                SEND MESSAGE <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+
+            <div class="glass-card journey-card reveal">
+              <h3>My Learning Journey</h3>
+              <p>
+                Setiap pengalaman, tantangan, dan pencapaian merupakan bagian
+                dari proses saya untuk terus belajar dan menjadi pribadi yang
+                lebih baik.
+              </p>
+              <div class="social-group">
+                <a
+                  href="https://wa.me/6285718813719"
+                  class="social-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  title="WhatsApp"
+                  ><i class="fa-brands fa-whatsapp"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/ailin_6148/"
+                  class="social-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  title="Instagram"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                <a
+                  href="https://github.com/Ailin-8912"
+                  class="social-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  title="GitHub"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a
+                  href="#"
+                  class="social-btn"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         HALAMAN 2: ARSIP TUGAS & SERTIFIKAT IT
+         ========================================================= -->
+    <main id="page-it" class="page-view">
+      <div class="container subpage-container">
+        <div class="subpage-topbar">
+          <a
+            href="#tasks"
+            class="back-btn"
+            data-page="home"
+            data-scroll="tasks"
+          >
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Kembali ke Beranda</span>
+          </a>
+        </div>
+
+        <section class="page-hero reveal">
+          <span class="badge-cyan"
+            ><i class="fa-solid fa-laptop-code"></i> Information
+            Technology</span
+          >
+          <h1 class="page-title">
+            Eksplorasi <span class="gradient-text">Dunia IT</span>
+          </h1>
+          <p class="page-subtitle">
+            Kumpulan tugas praktik pemrograman, pengembangan antarmuka web,
+            serta dokumentasi sertifikat pembelajaran di bidang teknologi.
+          </p>
+        </section>
+
+        <section class="it-tasks-section">
+          <div class="section-header reveal">
+            <span class="section-badge">Proyek & Praktik</span>
+            <h2 class="section-title">
+              Tugas <span class="gradient-text">Informatika</span>
+            </h2>
+          </div>
+
+          <div class="tasks-two-col">
+            <!-- KOLOM TUGAS 1 -->
+            <div class="glass-card it-card reveal">
+              <div class="card-top">
+                <div class="icon-box cyan-box">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <span class="task-num">01</span>
+              </div>
+              <h3>Student Voting</h3>
+              <p>
+                "Membangun sistem student voting interaktif untuk pemilihan
+                kandidat secara online dengan tampilan antarmuka yang jelas dan
+                mudah digunakan oleh pemilih."
+              </p>
+              <div class="tech-stack">
+                <span>HTML5</span>
+                <span>Vanilla CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="card-footer">
+                <a
+                  href="https://tugas-akhir-react-sandy.vercel.app/"
+                  class="btn-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Lihat Hasil Karya
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- KOLOM TUGAS 2 -->
+            <div class="glass-card it-card reveal">
+              <div class="card-top">
+                <div class="icon-box purple-box">
+                  <i class="fa-solid fa-terminal"></i>
+                </div>
+                <span class="task-num">02</span>
+              </div>
+              <h3>DigiLibrary</h3>
+              <p>
+                "Platform perpustakaan digital berbasis web untuk mencari,
+                mengelola, dan mengakses koleksi buku maupun bahan bacaan secara
+                praktis."
+              </p>
+              <div class="tech-stack">
+                <span>UI/UX Basic</span>
+                <span>Responsive Grid</span>
+                <span>Algoritma</span>
+              </div>
+              <div class="card-footer">
+                <a
+                  href="https://digi-library-rouge.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-project"
+                >
+                  Lihat Dokumentasi
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="certificates-section">
+          <div class="section-header reveal">
+            <span class="section-badge">Pencapaian & Pelatihan</span>
+            <h2 class="section-title">
+              Foto <span class="gradient-text">Sertifikat</span>
+            </h2>
+            <p class="section-desc">
+              Klik pada gambar sertifikat untuk memperbesar tampilan.
+            </p>
+          </div>
+
+          <div class="cert-grid">
+            <div
+              class="glass-card cert-card reveal"
+              onclick="openLightbox(this)"
+            >
+              <div class="cert-img-wrapper">
+                <img
+                  src="images/Sertifikat Hour OF Code.jpg"
+                  alt="Online Coding Challenge Certificate"
+                />
+                <div class="zoom-hint">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  <span>Perbesar</span>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-issuer">Online Coding Challenge</span>
+                <h4>Pengenalan Logika dan Algoritma</h4>
+                <p class="cert-year">Tahun 2025</p>
+              </div>
+            </div>
+
+            <div
+              class="glass-card cert-card reveal"
+              onclick="openLightbox(this)"
+            >
+              <div class="cert-img-wrapper">
+                <img
+                  src="images/Sertifikat Mahir Dev.png"
+                  alt="Sertifikat Logika Pemrograman"
+                />
+                <div class="zoom-hint">
+                  <i class="fa-solid fa-magnifying-glass-plus"></i>
+                  <span>Perbesar</span>
+                </div>
+              </div>
+              <div class="cert-info">
+                <span class="cert-issuer">Kelas Online</span>
+                <h4>Web Development</h4>
+                <p class="cert-year">Tahun 2026</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- =========================================================
+         HALAMAN 3: DOKUMENTASI VIDEO ENGLISH
+         ========================================================= -->
+    <main id="page-english" class="page-view">
+      <div class="container subpage-container">
+        <div class="subpage-topbar">
+          <a
+            href="#tasks"
+            class="back-btn"
+            data-page="home"
+            data-scroll="tasks"
+          >
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Kembali ke Beranda</span>
+          </a>
+        </div>
+
+        <section class="videos-section">
+          <div class="section-header reveal">
+            <span class="section-badge">Koleksi Video</span>
+            <h2 class="section-title">
+              Dokumentasi <span class="gradient-text">Video Tugas</span>
+            </h2>
+            <p class="section-desc">
+              Klik salah satu kartu di bawah untuk membuka dan menonton link
+              video terkait.
+            </p>
+          </div>
+
+          <div class="videos-grid">
+            <div class="glass-card video-card reveal">
+              <div class="video-thumb">
+                <img src="images/13.png" alt="Video 1" />
+                <div class="play-overlay">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+                <span class="duration">01:12</span>
+              </div>
+              <div class="video-info">
+                <span class="video-part">Unit 01</span>
+                <h3>Self-Introduction</h3>
+                <p>
+                  "Praktik perkenalan diri singkat dalam bahasa Inggris yang
+                  membahas identitas diri, minat belajar, dan hobi."
+                </p>
+                <a
+                  href="https://drive.google.com/file/d/12u0Ex9tqyk9MM8ZzcCtn2BUMOHTQtF4b/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-watch"
+                >
+                  Tonton Video
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="glass-card video-card reveal">
+              <div class="video-thumb">
+                <img src="images/14.png" alt="Video 2" />
+                <div class="play-overlay">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+                <span class="duration">03:19</span>
+              </div>
+              <div class="video-info">
+                <span class="video-part">Unit 02</span>
+                <h3>Daily Activities At Boarding School</h3>
+                <p>
+                  "Documenting my everyday life at boarding school, balancing
+                  academics, character building, and dorm life."
+                </p>
+                <a
+                  href="https://drive.google.com/file/d/13nFYMmwhIu26BhE-J7WFvMjkHlA39cZp/view?usp=drive_link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-watch"
+                >
+                  Tonton Video
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="glass-card video-card reveal">
+              <div class="video-thumb">
+                <img src="images/15.png" alt="Video 3" />
+                <div class="play-overlay">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+                <span class="duration">01:15</span>
+              </div>
+              <div class="video-info">
+                <span class="video-part">Unit 03</span>
+                <h3>Talking About My Family</h3>
+                <p>
+                  "Sharing a glimpse of my family members, our favorite moments
+                  together, and how they shape who I am today."
+                </p>
+                <a
+                  href="https://drive.google.com/file/d/12s_1N4p--p45RGBUkj1W_EV3-O4bSXSt/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-watch"
+                >
+                  Tonton Video
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="glass-card video-card reveal">
+              <div class="video-thumb">
+                <img src="images/16.png" alt="Podcast Past Live" />
+                <div class="play-overlay">
+                  <i class="fa-solid fa-play"></i>
+                </div>
+                <span class="duration">03:15</span>
+              </div>
+              <div class="video-info">
+                <span class="video-part">Podcast</span>
+                <h3>Podcast Past Live</h3>
+                <p>
+                  "Podcast obrolan santai seputar cerita nostalgia, keseruan,
+                  dan momen-momen tak terlupakan selama masa SMP."
+                </p>
+                <a
+                  href="https://drive.google.com/file/d/1yuebPWeFJfSkp8mu2I3r5NDebypZx63F/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-watch"
+                >
+                  Tonton Video
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- MODAL LIGHTBOX UNTUK MEMPERBESAR FOTO SERTIFIKAT -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+      <button class="lightbox-close" aria-label="Tutup">&times;</button>
+      <div class="lightbox-content">
+        <img id="lightbox-img" src="" alt="Preview Sertifikat" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <p id="footer-copy">
+          &copy; 2026 F.M — Personal Student Portfolio. All Rights Reserved.
+        </p>
+        <button
+          id="scroll-top"
+          class="scroll-top-btn"
+          title="Kembali ke atas"
+          aria-label="Kembali ke atas"
+        >
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </footer>
+
+    <!-- SATU FILE JAVASCRIPT -->
+    <script src="./script.js"></script>
+  </body>
+</html>
